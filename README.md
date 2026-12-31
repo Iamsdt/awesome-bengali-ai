@@ -348,6 +348,7 @@ A curated collection of resources, tools, datasets, models, and projects for Ben
 | **brnltk** | POS tagging and dialect processing (LSTM-based) | [PyPI](https://pypi.org/project/brnltk/) |
 | **csebuetnlp/normalizer** | Text normalization for Bangla | [GitHub](https://github.com/csebuetnlp/normalizer) |
 | **BanglaNLP Resources** | Comprehensive Bangla NLP datasets | [GitHub](https://github.com/banglanlp/bnlp-resources) |
+| **Bangla Humanizer** | AI writing skill, MCP server, and Python checker for natural Bangladeshi Bangla | [GitHub](https://github.com/mdanikhasan-me/bangla-humanizer) |
 
 ### Input Tools
 
