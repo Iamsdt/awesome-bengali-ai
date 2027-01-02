@@ -101,6 +101,7 @@ A curated collection of resources, tools, datasets, models, and projects for Ben
 | **bangla2vec** | Bengali sentence embeddings | [GitHub](https://github.com/sagorbrur/bangla2vec) |
 | **BanglaBERT** | ELECTRA-based embeddings for semantic search | [HuggingFace](https://huggingface.co/csebuetnlp/banglabert) |
 | **Bangla-BERT-base** | Pretrained BERT for Bangla | [HuggingFace](https://huggingface.co/sagorsarker/bangla-bert-base) |
+| **banglatok-embed-base** | 107M cross-script Bangla, Banglish & English retrieval embeddings trained on `bn-bpe-28k` | [HuggingFace](https://huggingface.co/iamaber/banglatok-embed-base) |
 
 ---
 
@@ -348,6 +349,7 @@ A curated collection of resources, tools, datasets, models, and projects for Ben
 | **brnltk** | POS tagging and dialect processing (LSTM-based) | [PyPI](https://pypi.org/project/brnltk/) |
 | **csebuetnlp/normalizer** | Text normalization for Bangla | [GitHub](https://github.com/csebuetnlp/normalizer) |
 | **BanglaNLP Resources** | Comprehensive Bangla NLP datasets | [GitHub](https://github.com/banglanlp/bnlp-resources) |
+| **banglatok** | Fast, lossless Bangla, Banglish & code-mixed subword BPE/Unigram tokenizer in Go + Python (zero Python deps) | [GitHub](https://github.com/iamaber/banglatok) |
 
 ### Input Tools
 
